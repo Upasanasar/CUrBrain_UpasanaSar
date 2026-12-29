@@ -1,9 +1,9 @@
 import java.util.*;
 public class Q31 {
     public static float serverLoad(int arr[] , int n , int k , int max_sum){
-        int curr_sum ;
+        int curr_sum = max_sum ;
         for(int i = k ; i < n ; i++){
-            curr_sum = max_sum - arr[i - k] + arr[i];
+            curr_sum = curr_sum - arr[i - k] + arr[i];
             if (curr_sum > max_sum )
                 max_sum = curr_sum;
         }
